@@ -1,6 +1,6 @@
 # flowline-site
 
-Public website for **Flowline: Lava Island Puzzle**, a premium puzzle-strategy game for iPhone.
+Public website for **Flowline: Volcano Island**, a puzzle-strategy game for iPhone.
 *Steer the lava. Settle the new land.*
 
 Live at <https://jakeintech.github.io/flowline-site/> (GitHub Pages, from `main` /).
